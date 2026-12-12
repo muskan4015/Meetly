@@ -1,6 +1,6 @@
 let IS_PROD = false;
 const server = IS_PROD ?
-    "https://apnacollegebackend.onrender.com" :
+    "https://meetlybackend-fsdh.onrender.com" :
 
     "http://localhost:8000"
 
